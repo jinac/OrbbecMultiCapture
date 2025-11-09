@@ -1,0 +1,5 @@
+opencv-python
+numpy
+protobuf
+pyzmq
+pyorbbecsdk2
